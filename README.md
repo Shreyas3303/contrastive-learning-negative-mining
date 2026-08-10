@@ -19,25 +19,19 @@ These plots provide a concise overview of the dataset, the SimCLR augmentation p
 
 ![Class Distribution in STL-10 Labeled Training Set](assets/class_distribution.png)
 
-*The labeled training set is perfectly balanced across all 10 classes, with 500 images per class.*
-
-### Demonstration of Two-View Transform (Data Augmentation)
-
-![Demonstration of Two-View Transform](assets/two_view_transform_demo.png)
-
-*SimCLR generates two differently augmented "views" of each image (random crop, flip, color jitter, blur) and pulls their representations together during contrastive pretraining.*
+The labeled training set is perfectly balanced across all 10 classes, with 500 images per class
 
 ### SimCLR Pretraining Progress
 
 ![SimCLR Pretraining Progress](assets/simclr_training_progress.png)
 
-*Training loss, alignment, uniformity, and learning rate over the final epochs of SimCLR pretraining. Loss trends downward as positive pairs are pulled closer together; alignment measures closeness of positive pairs (lower is better), and uniformity measures spread across the embedding hypersphere (more negative is better).*
+Training loss, alignment, uniformity, and learning rate over the final epochs of SimCLR pretraining. Loss trends downward as positive pairs are pulled closer together; alignment measures closeness of positive pairs (lower is better), and uniformity measures spread across the embedding hypersphere (more negative is better)
 
 ### SimCLR vs. Supervised Baseline on STL-10
 
 ![SimCLR vs. Supervised Baseline on STL-10](assets/simclr_vs_supervised_comparison.png)
 
-*This bar chart compares linear-probe test accuracy on top of frozen SimCLR embeddings against a fully supervised ResNet-18, across 1%, 10%, and 100% of labeled training data.*
+This bar chart compares linear-probe test accuracy on top of frozen SimCLR embeddings against a fully supervised ResNet-18, across 1%, 10%, and 100% of labeled training data.
 
 ## Interactive t-SNE Visualizations
 

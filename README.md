@@ -1,10 +1,5 @@
 # Contrastive Learning with Hard-Negative Mining (SimCLR on STL-10)
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-ResNet--18-EE4C2C?logo=pytorch&logoColor=white)
-![Dataset](https://img.shields.io/badge/Dataset-STL--10-6a4ce2)
-![Method](https://img.shields.io/badge/Method-SimCLR%20%2B%20hard%20negatives-00b894)
-
 A from-scratch PyTorch implementation of **SimCLR** self-supervised pretraining, with a custom **hard-negative-weighted NT-Xent loss**. The model learns image representations from **100,000 unlabeled STL-10 images**. Representation quality is then measured with a frozen-encoder linear probe against a supervised ResNet-18 trained from scratch, at 1%, 10% and 100% of the labels.
 
 <p align="center">
